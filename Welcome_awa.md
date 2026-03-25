@@ -1,4 +1,4 @@
-[English]()
+[English](https://github.com/niuniuyike/Nanyu_awa/wiki/Welcome_awa_English)
 功能：为每个进入服务器的玩家推送消息
 
 
@@ -10,6 +10,7 @@
 !!!!      \\n换行      !!!!
     
 其余的你看示例，把示例喂给AI，让AI帮你转换（
+
 "&bMSU 3.0 Beta 2.0 2026/3/25\\n&6· 服务器升级至26.1版本\\n&e· 更新Welcome_awa，支持26.1\\n&e· 更新qqbot_awa，支持26.1，增加数据传输加密功能\\n&e· 实装motd_awa\\n&e· 优化了一些内容"
 
 
