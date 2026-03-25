@@ -14,4 +14,5 @@
 "&bMSU 3.0 Beta 2.0 2026/3/25\\n&6· 服务器升级至26.1版本\\n&e· 更新Welcome_awa，支持26.1\\n&e· 更新qqbot_awa，支持26.1，增加数据传输加密功能\\n&e· 实装motd_awa\\n&e· 优化了一些内容"
 
 
-<img width="149" height="121" alt="example" src="https://github.com/user-attachments/assets/b5b36126-c9c8-4de4-846b-1e23db0565c4" />
+![example](https://github.com/user-attachments/assets/4017f7e7-1565-474b-acb8-6f0b09edf5ef)
+
