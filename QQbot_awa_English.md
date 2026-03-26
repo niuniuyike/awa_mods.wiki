@@ -52,7 +52,7 @@ Command Guide:
 Use `!` or `！`
 
 - `!ping` - Test connection
-- `!link [address] [password]` - Link to Minecraft server
+- `!link [address] [password]` - Link to Minecraft server **!!! NOTE !!!**  Assuming your server address is `mc.1145.com`, you need to enter the link address as `mc.1145.com:[port]`. Please ensure that the server port is open and accessible.
 - `!unlink` - Disconnect server association
 - `!bind` - Get binding verification code
 - `!unbind` - Unbind account
