@@ -1,4 +1,4 @@
-#欢迎来到awa_mods的wiki
+欢迎来到awa_mods的wiki
 
 [English](https://github.com/niuniuyike/Nanyu_awa/wiki/Home_English)
 
