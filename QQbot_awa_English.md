@@ -14,7 +14,7 @@ Usage only for Windows:
 4. Navigate to NapCat.Shell.Windows.OneKey\NapCat.Version.Shell\versions\version\resources\app\napcat\config\onebot11_yourQQ.json
 
 5. Replace with the following and save:
-```json
+`
 {
   "network": {
     "httpServers": [],
@@ -60,7 +60,7 @@ Use `!` or `！`
 - `!message [on/off]` - Toggle broadcast notifications for server online/offline status and player join/leave
 - `!disturb [start] [end]/none` - Set broadcast time window (format [hhmm] [hhmm], e.g., `!disturb 0600 0100` broadcasts from 6:00 AM to 1:00 AM next day)
 - `!server` - Check server status
-```
+`
 
 --------------------------------------------------
 
