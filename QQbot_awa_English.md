@@ -1,6 +1,3 @@
-Here's the translated version to English:
-
-
 This bot requires [NapCat](https://github.com/NapNeko/NapCatQQ)
 
 Usage only for Windows:
