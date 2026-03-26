@@ -61,3 +61,7 @@ Use `!` or `！`
 - `!disturb [start] [end]/none` - Set broadcast time window (format [hhmm] [hhmm], e.g., `!disturb 0600 0100` broadcasts from 6:00 AM to 1:00 AM next day)
 - `!server` - Check server status
 ```
+
+--------------------------------------------------
+
+awabot_config.json allows you to change the port and password.
