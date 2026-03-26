@@ -1,5 +1,3 @@
-[English](url)
-
 此bot需要使用[NapCat](https://github.com/NapNeko/NapCatQQ)
 
 使用方法仅windows
