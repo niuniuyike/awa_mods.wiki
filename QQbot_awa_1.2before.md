@@ -1,4 +1,4 @@
-#此教程仅适用于v1.2及以前的版本
+**#此教程仅适用于v1.2及以前的版本**
 
 此 bot 需要使用 [NapCat](https://github.com/NapNeko/NapCatQQ)
 
