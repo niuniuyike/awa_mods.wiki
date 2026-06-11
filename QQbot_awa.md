@@ -2,7 +2,7 @@
 
 > 基于QQ官方机器人API的Minecraft服务器管理机器人  
 > **适用版本：v1.2.1及以后（基于botpy重构版）**
-> [v1.2版本](https://github.com/niuniuyike/awa_mods/wiki/QQbot_awa_1.2before)
+> [v1.2版本及以前](https://github.com/niuniuyike/awa_mods/wiki/QQbot_awa_1.2before)
 
 ---
 
