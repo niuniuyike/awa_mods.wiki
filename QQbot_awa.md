@@ -181,29 +181,4 @@ python qqbot_client.py
 
 ---
 
-## 双向绑定流程说明
-
-游戏 Mod 与 QQ Bot 通过验证码实现绑定，有 **两种方式**：
-
-### 方式一：从游戏发起绑定
-
-```
-游戏内执行 /qqbot bind server
-    ↓ 获得 4 位验证码（如 1234）
-    ↓
-QQ 私聊 Bot 发送 /bind server 1234
-    ↓
-绑定成功（safety=1）或进入审核队列（safety=2）
-```
-
-### 方式二：从 QQ 发起绑定
-
-```
-QQ 私聊 Bot 发送 /bind bot
-    ↓ 获得验证码（如 5678）
-    ↓
-游戏内执行 /qqbot bind bot 5678
-    ↓
-绑定成功
-```
 
