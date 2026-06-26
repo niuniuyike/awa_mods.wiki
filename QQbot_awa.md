@@ -6,7 +6,7 @@
 >
 > **适用版本**：v1.2.1 及以上（基于 botpy 重构版）
 >
->  [v1.2 及以前版本请戳这里](https://github.com/niuniuyike/awa_mods/wiki/QQbot_awa_1.2before)
+>  [v1.2 及以前版本和napcat版本请戳这里](https://github.com/niuniuyike/awa_mods/wiki/QQbot_awa_1.2-and-napcat-version)
 
 ---
 
